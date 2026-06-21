@@ -1,0 +1,25 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+input{
+    padding: 10px;
+    margin: 5px;
+}
+
+button{
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+#box{
+    width: 100px;
+    height: 100px;
+
+    background-color: blue;
+
+    margin: 20px auto;
+
+    transition: 1s;
+}

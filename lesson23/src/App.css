@@ -1,0 +1,51 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.app{
+  min-height: 100vh;
+  padding: 40px;
+  background-color: white;
+  color: black;
+  transition: 0.3S;
+}
+
+.dark{
+  background-color: #1e1e1e;
+  color: white;
+}
+h1{
+  margin-bottom: 30px;
+}
+section{
+  border: 1px solid gray;
+
+  padding: 20px;
+
+  margin-bottom: 30px;
+
+  border-radius: 10px;
+}
+
+button{
+  padding: 10px 20px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+
+  cursor: pointer;
+}
+
+.card{
+  border: 1px solid gray;
+
+  padding: 15px;
+
+  border-radius: 10px;
+}
+
